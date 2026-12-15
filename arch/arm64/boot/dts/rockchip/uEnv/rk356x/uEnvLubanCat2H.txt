@@ -42,4 +42,5 @@ gsdt_plugin0=/dtb/overlay/rk3568-lubancat-2h-dsi1-vp1-generic-overlay.dtbo
 #Enable DDR testing during the U-Boot stage
 stressapptest_enable=0
 stressapptest_time=60
-intensity=4
+stressapptest_intensity=4
+stressapptest_boot=0
