@@ -12,8 +12,8 @@ if test -e ${devtype} ${devnum}:${distro_bootpart} /uEnv/uEnv.txt; then
     env import -t ${env_addr_r} 0x8000
 
     if test "${stressapptest_enable}" = "1"; then
-        echo [boot.cmd] Start the stressapptest test. Test duration: "${stressapptest_time}"s
-        if stressapptest "${stressapptest_time}"; then
+        echo [boot.cmd] Start the stressapptest test. Time: "${stressapptest_time}"s, intensity: "${stressapptest_intensity}"
+        if stressapptest "${stressapptest_time}" "${stressapptest_intensity}"; then
             setenv stressapptest_result "pass"
         else
             setenv stressapptest_result "fail"
